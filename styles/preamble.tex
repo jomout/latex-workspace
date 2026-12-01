@@ -1,0 +1,26 @@
+% !TeX root = ../main.tex
+\usepackage{iftex}
+\ifPDFTeX%
+  \usepackage[LGR,T1]{fontenc}
+\else
+  \usepackage{fontspec}
+  \setmainfont{cmunrm.otf}[
+    BoldFont=cmunbx.otf,
+    ItalicFont=cmunti.otf,
+    BoldItalicFont=cmunbi.otf
+  ]
+\fi
+\usepackage[greek,main=english]{babel}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb}
+% The example uses native PDF graphics and disables shell escape.
+\newcommand{\DoNotLoadEpstopdf}{}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=numeric]{biblatex}
+\addbibresource{references.bib}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english,nameinlink]{cleveref}

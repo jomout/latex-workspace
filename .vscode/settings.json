@@ -1,0 +1,25 @@
+{
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.outDir": "%DIR%/build",
+  "latex-workshop.latex.autoClean.run": "never",
+  "latex-workshop.latex.build.forceRecipeUsage": true,
+  "latex-workshop.latex.recipes": [
+    { "name": "latexmk", "tools": ["latexmk (workspace)"] }
+  ],
+  "latex-workshop.latex.tools": [
+    { "name": "latexmk (workspace)", "command": "latexmk", "args": ["%DOC_EXT%"], "cwd": "%DIR%" }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.formatting.latex": "latexindent",
+  "latex-workshop.formatting.latexindent.args": [
+    "-c",
+    "%TMPDIR%/",
+    "-l=%WORKSPACE_FOLDER%/.latexindent.yaml",
+    "%TMPFILE%"
+  ],
+  "latex-workshop.linting.chktex.enabled": true,
+  "latex-workshop.linting.chktex.exec.args": ["-q"],
+  "[latex]": {
+    "editor.defaultFormatter": "James-Yu.latex-workshop"
+  }
+}

@@ -1,0 +1,12 @@
+% !TeX root = ../main.tex
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}
+    \node[draw, rounded corners] (probe) at (0,0) {Probe};
+    \node[draw, rounded corners] (bath) at (3.5,0) {Water bath};
+    \node[draw, rounded corners] (reference) at (7,0) {Reference};
+    \draw[->] (probe) -- (bath);
+    \draw[->] (reference) -- (bath);
+  \end{tikzpicture}
+  \caption{The two sensors sample the same water bath.}\label{fig:bench}
+\end{figure}

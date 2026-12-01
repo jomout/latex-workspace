@@ -1,0 +1,6 @@
+inputs:
+  devenv:
+    url: github:cachix/devenv/v2.4.0
+  nixpkgs:
+    # Pins the TeX Live distribution and every package in the shell.
+    url: github:NixOS/nixpkgs/7687e73ff4391c39d61e37f5628756e47bfb0cdf

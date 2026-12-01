@@ -1,0 +1,2 @@
+# Inherit ChkTeX's standard checks. Use % chktex <number> on individual
+# lines where deliberate LaTeX syntax triggers a false positive.
